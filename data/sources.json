@@ -1,0 +1,130 @@
+{
+  "powershell": {
+    "title": "Microsoft Learn - PowerShell documentation",
+    "url": "https://learn.microsoft.com/en-us/powershell/"
+  },
+  "powershell_mgmt": {
+    "title": "Microsoft Learn - Microsoft.PowerShell.Management cmdlets",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/?view=powershell-7.6"
+  },
+  "powershell_utility": {
+    "title": "Microsoft Learn - Microsoft.PowerShell.Utility cmdlets",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/?view=powershell-7.6"
+  },
+  "powershell_core": {
+    "title": "Microsoft Learn - Microsoft.PowerShell.Core cmdlets",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/?view=powershell-7.6"
+  },
+  "powershell_security": {
+    "title": "Microsoft Learn - Microsoft.PowerShell.Security cmdlets",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/?view=powershell-7.6"
+  },
+  "powershell_net": {
+    "title": "Microsoft Learn - Windows networking PowerShell cmdlets",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/nettcpip/?view=windowsserver2025-ps"
+  },
+  "windows_cmd": {
+    "title": "Microsoft Learn - Windows Commands reference",
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands"
+  },
+  "windows_shortcuts": {
+    "title": "Microsoft Support - Keyboard shortcuts in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+  },
+  "powertoys": {
+    "title": "Microsoft Learn - Microsoft PowerToys",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/"
+  },
+  "powertoys_run": {
+    "title": "Microsoft Learn - PowerToys Run",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/run"
+  },
+  "powertoys_palette": {
+    "title": "Microsoft Learn - PowerToys Command Palette",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview"
+  },
+  "powertoys_fancyzones": {
+    "title": "Microsoft Learn - PowerToys FancyZones",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+  },
+  "powertoys_color": {
+    "title": "Microsoft Learn - PowerToys Color Picker",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/color-picker"
+  },
+  "powertoys_text": {
+    "title": "Microsoft Learn - PowerToys Text Extractor",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/text-extractor"
+  },
+  "powertoys_peek": {
+    "title": "Microsoft Learn - PowerToys Peek",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/peek"
+  },
+  "powertoys_screen": {
+    "title": "Microsoft Learn - PowerToys Screen Ruler",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+  },
+  "powertoys_mouse": {
+    "title": "Microsoft Learn - PowerToys Mouse Utilities",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities"
+  },
+  "linux_coreutils": {
+    "title": "GNU Coreutils manual",
+    "url": "https://www.gnu.org/software/coreutils/manual/coreutils.html"
+  },
+  "linux_manpages": {
+    "title": "Linux man-pages project",
+    "url": "https://www.man7.org/linux/man-pages/"
+  },
+  "linux_systemd": {
+    "title": "systemd systemctl manual",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html"
+  },
+  "linux_journalctl": {
+    "title": "systemd journalctl manual",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html"
+  },
+  "linux_ssh": {
+    "title": "OpenSSH manual pages",
+    "url": "https://man.openbsd.org/ssh"
+  },
+  "linux_rsync": {
+    "title": "rsync official documentation",
+    "url": "https://rsync.samba.org/documentation.html"
+  },
+  "linux_curl": {
+    "title": "curl man page",
+    "url": "https://curl.se/docs/manpage.html"
+  },
+  "linux_docker": {
+    "title": "Docker CLI reference",
+    "url": "https://docs.docker.com/reference/cli/docker/"
+  },
+  "illustrator": {
+    "title": "Adobe Help - Default keyboard shortcuts for Illustrator",
+    "url": "https://helpx.adobe.com/illustrator/using/default-keyboard-shortcuts.html"
+  },
+  "premiere": {
+    "title": "Adobe Help - Premiere default keyboard shortcuts",
+    "url": "https://helpx.adobe.com/premiere/desktop/get-started/keyboard-shortcuts/default-keyboard-shortcuts.html"
+  },
+  "after_effects": {
+    "title": "Adobe Help - Keyboard shortcuts in After Effects",
+    "url": "https://helpx.adobe.com/after-effects/desktop/get-started/keyboard-shortcuts/keyboard-shortcuts-reference.html"
+  },
+  "davinci": {
+    "title": "Blackmagic Design - DaVinci Resolve Reference Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+  },
+  "blender": {
+    "title": "Blender Manual - Default Keymap",
+    "url": "https://docs.blender.org/manual/en/latest/interface/keymap/blender_default.html"
+  },
+  "obs_hotkeys": {
+    "title": "OBS Knowledge Base - Keyboard Shortcuts",
+    "url": "https://obsproject.com/kb/keyboard-shortcuts"
+  },
+  "obs_launch": {
+    "title": "OBS Knowledge Base - Launch Parameters",
+    "url": "https://obsproject.com/kb/launch-parameters"
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "powershell",
+    "name": "PowerShell",
+    "section": "PowerShell",
+    "platform": "Windows, Linux, macOS",
+    "kind": "shell",
+    "accent": "blue",
+    "description": "Object-oriented shell, scripting language, remoting environment, and automation platform for administrators and developers."
+  },
+  {
+    "slug": "linux",
+    "name": "Linux Terminal",
+    "section": "Linux Terminal",
+    "platform": "Linux",
+    "kind": "shell",
+    "accent": "teal",
+    "description": "GNU/Linux shell commands, pipelines, scripting, system administration, networking, package management, storage, and container operations."
+  },
+  {
+    "slug": "windows-cmd",
+    "name": "Windows Command Prompt",
+    "section": "Windows Command Prompt",
+    "platform": "Windows",
+    "kind": "shell",
+    "accent": "slate",
+    "description": "Classic Windows command shell reference for files, diagnostics, networking, services, batch scripts, repair tools, and administration."
+  },
+  {
+    "slug": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "section": "Adobe Illustrator",
+    "platform": "Windows, macOS",
+    "kind": "creative",
+    "accent": "orange",
+    "description": "Vector illustration shortcuts, tools, object operations, type, paths, artboards, panels, exports, and professional production workflows."
+  },
+  {
+    "slug": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "section": "Adobe Premiere Pro",
+    "platform": "Windows, macOS",
+    "kind": "creative",
+    "accent": "violet",
+    "description": "Nonlinear editing shortcuts for playback, tools, timeline operations, trimming, markers, multicam, audio, effects, captions, and export workflows."
+  },
+  {
+    "slug": "adobe-after-effects",
+    "name": "Adobe After Effects",
+    "section": "Adobe After Effects",
+    "platform": "Windows, macOS",
+    "kind": "creative",
+    "accent": "indigo",
+    "description": "Motion graphics and compositing shortcuts for timeline navigation, layers, properties, keyframes, masks, preview, expressions, and rendering."
+  },
+  {
+    "slug": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "section": "DaVinci Resolve",
+    "platform": "Windows, Linux, macOS",
+    "kind": "creative",
+    "accent": "rose",
+    "description": "Editing, Cut page, Fusion, Color, Fairlight, Deliver, timeline, node, grading, playback, multicam, and media-management command reference."
+  },
+  {
+    "slug": "blender",
+    "name": "Blender",
+    "section": "Blender",
+    "platform": "Windows, Linux, macOS",
+    "kind": "creative",
+    "accent": "amber",
+    "description": "3D navigation, object mode, edit mode, sculpting, UV, shader, material, rendering, animation, rigging, geometry nodes, and viewport shortcuts."
+  },
+  {
+    "slug": "obs",
+    "name": "OBS Studio",
+    "section": "OBS Studio",
+    "platform": "Windows, Linux, macOS",
+    "kind": "streaming",
+    "accent": "zinc",
+    "description": "Streaming and recording workflow reference covering hotkeys, scenes, sources, audio, replay buffer, virtual camera, profiles, and launch automation."
+  },
+  {
+    "slug": "windows-shortcuts",
+    "name": "Basic Windows Shortcuts",
+    "section": "Basic Windows Shortcuts",
+    "platform": "Windows",
+    "kind": "os",
+    "accent": "sky",
+    "description": "Core Windows keyboard shortcuts for window management, File Explorer, virtual desktops, screenshots, accessibility, taskbar, clipboard, and productivity."
+  },
+  {
+    "slug": "powertoys",
+    "name": "Windows PowerToys Shortcuts",
+    "section": "Windows PowerToys Shortcuts",
+    "platform": "Windows",
+    "kind": "os",
+    "accent": "cyan",
+    "description": "PowerToys module shortcuts and workflows for Run, Command Palette, FancyZones, PowerRename, Color Picker, Text Extractor, Awake, Peek, Mouse Utilities, and more."
+  }
+]

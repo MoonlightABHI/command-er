@@ -1,0 +1,98 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Tool {
+  id           String        @id @default(cuid())
+  slug         String        @unique
+  name         String
+  section      String
+  platform     String
+  kind         String
+  accent       String?
+  description  String
+  commandItems CommandItem[]
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+}
+
+model CommandItem {
+  id                  String    @id @default(cuid())
+  slug                String    @unique
+  toolId              String?
+  tool                Tool?     @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  toolSlug            String
+  toolName            String
+  sectionName         String
+  kind                String
+  name                String
+  command             String?
+  shortcut            String?
+  platform            String?
+  category            String
+  subcategory         String
+  difficulty          String
+  oneLine             String
+  detailedExplanation String
+  syntax              String?
+  parameters          Json?
+  examples            Json?
+  commonUseCase       String?
+  related             Json?
+  tags                Json?
+  aliases             Json?
+  taskKeys            Json?
+  sourceTitle         String?
+  sourceUrl           String?
+  lastReviewed        DateTime?
+  verificationStatus  String?
+  sourceType          String?
+  versionNote         String?
+  searchText          String    @default("")
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  @@index([toolSlug])
+  @@index([category])
+  @@index([difficulty])
+  @@index([kind])
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  itemSlug  String
+  note      String?
+  createdAt DateTime @default(now())
+}
+
+model SourceReference {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  title     String
+  url       String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CoverageMetric {
+  id                 String   @id @default(cuid())
+  toolSlug           String   @unique
+  tool               String
+  section            String
+  currentCount       Int
+  targetCount        Int
+  coveragePercent    Int
+  status             String
+  primarySourceTitle String
+  primarySourceUrl   String
+  lastReviewed       DateTime?
+  knownGaps          Json?
+  notes              String
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}

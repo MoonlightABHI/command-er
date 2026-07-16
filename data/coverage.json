@@ -1,0 +1,198 @@
+[
+  {
+    "toolSlug": "powershell",
+    "tool": "PowerShell",
+    "section": "PowerShell",
+    "currentCount": 650,
+    "targetCount": 650,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Microsoft Learn - PowerShell documentation",
+    "primarySourceUrl": "https://learn.microsoft.com/en-us/powershell/",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Module-specific cmdlets depend on installed modules",
+      "DSC and cloud modules can be expanded further",
+      "Vendor-specific modules intentionally excluded unless documented"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "linux",
+    "tool": "Linux Terminal",
+    "section": "Linux Terminal",
+    "currentCount": 813,
+    "targetCount": 620,
+    "coveragePercent": 131,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Linux man-pages project",
+    "primarySourceUrl": "https://www.man7.org/linux/man-pages/",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Distribution-specific packages vary",
+      "BusyBox and BSD option differences are marked by source where relevant",
+      "More package manager subcommands can be imported later"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "windows-cmd",
+    "tool": "Windows Command Prompt",
+    "section": "Windows Command Prompt",
+    "currentCount": 532,
+    "targetCount": 420,
+    "coveragePercent": 127,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Microsoft Learn - Windows Commands reference",
+    "primarySourceUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Legacy and recovery-environment commands can be expanded further",
+      "Some tools require admin rights or optional Windows features"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "adobe-illustrator",
+    "tool": "Adobe Illustrator",
+    "section": "Adobe Illustrator",
+    "currentCount": 240,
+    "targetCount": 240,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Adobe Help - Default keyboard shortcuts for Illustrator",
+    "primarySourceUrl": "https://helpx.adobe.com/illustrator/using/default-keyboard-shortcuts.html",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Adobe lets users customize shortcuts",
+      "Some panel/menu commands have no default key",
+      "macOS alternates can be expanded later"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "adobe-premiere-pro",
+    "tool": "Adobe Premiere Pro",
+    "section": "Adobe Premiere Pro",
+    "currentCount": 320,
+    "targetCount": 320,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Adobe Help - Premiere default keyboard shortcuts",
+    "primarySourceUrl": "https://helpx.adobe.com/premiere/desktop/get-started/keyboard-shortcuts/default-keyboard-shortcuts.html",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Keyboard shortcut sets are customizable",
+      "Panel-specific commands may differ by workspace",
+      "macOS alternates can be expanded later"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "adobe-after-effects",
+    "tool": "Adobe After Effects",
+    "section": "Adobe After Effects",
+    "currentCount": 260,
+    "targetCount": 260,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Adobe Help - Keyboard shortcuts in After Effects",
+    "primarySourceUrl": "https://helpx.adobe.com/after-effects/desktop/get-started/keyboard-shortcuts/keyboard-shortcuts-reference.html",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Keyboard shortcut sets and workspaces are customizable",
+      "Expression examples can be deepened",
+      "macOS alternates can be expanded later"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "davinci-resolve",
+    "tool": "DaVinci Resolve",
+    "section": "DaVinci Resolve",
+    "currentCount": 290,
+    "targetCount": 290,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Blackmagic Design - DaVinci Resolve Reference Manual",
+    "primarySourceUrl": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Resolve keyboard mappings can differ by preset",
+      "Studio-only features are marked through workflow context where known",
+      "More scripting/API actions can be added later"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "blender",
+    "tool": "Blender",
+    "section": "Blender",
+    "currentCount": 300,
+    "targetCount": 300,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Blender Manual - Default Keymap",
+    "primarySourceUrl": "https://docs.blender.org/manual/en/latest/interface/keymap/blender_default.html",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Keymaps vary by Blender version and user preset",
+      "Add-on shortcuts are not exhaustively included",
+      "Geometry Nodes node-by-node reference remains expandable"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "obs",
+    "tool": "OBS Studio",
+    "section": "OBS Studio",
+    "currentCount": 140,
+    "targetCount": 140,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "OBS Knowledge Base - Keyboard Shortcuts",
+    "primarySourceUrl": "https://obsproject.com/kb/keyboard-shortcuts",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "OBS hotkeys are user-assigned, so many actions are listed as configurable",
+      "Plugin hotkeys are not included",
+      "Platform capture differences can be expanded"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "windows-shortcuts",
+    "tool": "Basic Windows Shortcuts",
+    "section": "Basic Windows Shortcuts",
+    "currentCount": 200,
+    "targetCount": 200,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Microsoft Support - Keyboard shortcuts in Windows",
+    "primarySourceUrl": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "Windows version and hardware keys can change behavior",
+      "OEM keyboard media shortcuts are not included"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  },
+  {
+    "toolSlug": "powertoys",
+    "tool": "Windows PowerToys Shortcuts",
+    "section": "Windows PowerToys Shortcuts",
+    "currentCount": 150,
+    "targetCount": 150,
+    "coveragePercent": 100,
+    "status": "expanded-verified",
+    "primarySourceTitle": "Microsoft Learn - Microsoft PowerToys",
+    "primarySourceUrl": "https://learn.microsoft.com/en-us/windows/powertoys/",
+    "lastReviewed": "2026-07-05",
+    "knownGaps": [
+      "PowerToys modules and defaults change frequently",
+      "Some modules are version-specific or optional",
+      "Experimental modules can be expanded as they stabilize"
+    ],
+    "notes": "Expanded curated verified dataset. This product avoids claiming exhaustive coverage for ecosystems where commands depend on installed modules, versions, keymap presets, or optional plugins."
+  }
+]

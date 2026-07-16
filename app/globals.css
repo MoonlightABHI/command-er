@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  background: #f8fbff;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.22);
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+@layer components {
+  .ce-card {
+    @apply rounded-[1.75rem] border border-slate-200 bg-white/90 shadow-sm ring-1 ring-white/70 dark:border-slate-800 dark:bg-slate-900/90 dark:ring-slate-800/80;
+  }
+
+
+  .soft-grid-bg {
+    background-image: radial-gradient(circle at 1px 1px, rgba(37, 99, 235, 0.14) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+
+  .card-grid-bg {
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(59, 130, 246, 0.16) 1px, transparent 0),
+      radial-gradient(circle at 78% 10%, rgba(139, 92, 246, 0.16), transparent 30%);
+    background-size: 22px 22px, auto;
+  }
+}
+
+@media (max-width: 640px) {
+  input,
+  select,
+  textarea,
+  button {
+    font-size: 16px;
+  }
+}
